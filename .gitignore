@@ -17,3 +17,5 @@ _tmp/
 build/
 
 .idea
+config.bat
+node_modules
